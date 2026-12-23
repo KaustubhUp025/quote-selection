@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@github/prettier-config": "0.0.4",
-    "@vitest/browser": "^4.1.7",
+    "@vitest/browser": "^4.0.7",
     "@vitest/browser-playwright": "^4.1.7",
     "eslint": "^8.0.1",
     "eslint-plugin-github": "^4.10.1",
